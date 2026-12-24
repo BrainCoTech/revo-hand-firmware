@@ -97,10 +97,11 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 
 Revo3 主控固件通过 SDK 的 OTA/DFU 接口升级，支持 Modbus RTU 和 CAN FD。升级前请核对设备产品代号、当前固件版本和通信协议；升级过程中必须保持设备供电和通信连接。
 
-| 通信协议 | 固件版本 | 构建时间 | 下载 | SHA-256 |
+| 通信协议 | 固件版本 | 构建时间 (UTC+8) | 下载 | SHA-256 |
 |---------|---------|---------|---------|---------|
-| Modbus RTU / CAN FD | V0.1.2 | 2026-09-28 20:36 | [revo23-fw-V0.1.2-2609282036.bin](firmware/revo3/revo23-fw-V0.1.2-2609282036.bin) | `2a423832de5ccd8f0eed6c46d383d1037e46c30af8ba6138d0cabdf62a89c82a` |
-| Modbus RTU / CAN FD | V0.1.3 | 2026-10-12 09:34 | [revo23-fw-V0.1.3-2610120934.bin](firmware/revo3/revo23-fw-V0.1.3-2610120934.bin) | `72fe4770b30da3f0b08d167e3308c9deca4dff9641e4d58704460ff6f86e37bb` |
+| Modbus RTU / CAN FD | V0.1.2 | 2026-09-28 20:36 | [revo23-fw-V0.1.2-2609282036.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/universal/revo3/firmware/v0.1.2/revo23-fw-V0.1.2-2609282036.bin) | `2a423832de5ccd8f0eed6c46d383d1037e46c30af8ba6138d0cabdf62a89c82a` |
+| Modbus RTU / CAN FD | V0.1.3 | 2026-10-12 09:34 | [revo23-fw-V0.1.3-2610120934.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/universal/revo3/firmware/v0.1.3/revo23-fw-V0.1.3-2610120934.bin) | `72fe4770b30da3f0b08d167e3308c9deca4dff9641e4d58704460ff6f86e37bb` |
+| Modbus RTU / CAN FD | V0.2.1 | 2026-12-09 16:36 | [BC_Revo3_fw_21_V0.2.1.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/universal/revo3/firmware/v0.2.1/BC_Revo3_fw_21_V0.2.1.bin) | `947937c3a232b0246b5843b130775ebf374d7356036d5fc8e1df25ae639f502f` |
 
 > [!WARNING]
 > 这些文件是 Revo3 主控固件，不适用于 Revo 1 或 Revo 2。一次升级只选择一个文件；升级完成后重新连接设备并读取固件版本确认结果。是否允许从 V0.1.3 回退到 V0.1.2，须以固件发布说明为准。
@@ -120,6 +121,7 @@ Revo3 主控固件通过 SDK 的 OTA/DFU 接口升级，支持 Modbus RTU 和 CA
 | `Revo2_V1.0.10.F.1_2510091755.bin` | Revo 2 Advanced / Tactile (控制板) |
 | `revo23-fw-V0.1.2-2609282036.bin` | Revo 3 主控固件 |
 | `revo23-fw-V0.1.3-2610120934.bin` | Revo 3 主控固件 |
+| `BC_Revo3_fw_21_V0.2.1.bin` | Revo 3 主控固件 |
 
 ---
 
