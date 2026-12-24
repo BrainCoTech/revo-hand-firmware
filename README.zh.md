@@ -34,6 +34,13 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 |------|------|---------|
 | Windows | V0.0.19 | [BrainCo_RevoII_Hand_Tool_win_v0.0.19](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/tools/v0.0.19/BrainCo_RevoII_Hand_Tool_win_0635_v0.0.19_20251218.7z) |
 
+### Revo 3 桌面工具
+
+| 平台 | 版本 | 下载链接 |
+| --- | --- | --- |
+| Windows x64 | v2.3.1 | [下载 ZIP](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo3/tools/v2.3.1/BC_Revo3_Tool_win_v2.3.1_f30f.zip) |
+| Windows x64 | v2.2.0 | [下载 7z](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo3/tools/v2.2.0/Revo3_Tool_d949cb5_v2.2.0_20261111.7z) |
+
 ---
 
 ## 固件
