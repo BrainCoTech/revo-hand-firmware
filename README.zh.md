@@ -55,7 +55,6 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 | 通信协议 | 固件版本 | 下载链接 |
 |---------|---------|---------|
 | Modbus | V0.1.7 | [FW_MotorController_Release_SecureOTA_modbus_0.1.7.ota](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo1/firmware/basic/modbus/v0.1.7/FW_MotorController_Release_SecureOTA_modbus_0.1.7.ota) |
-| Protobuf | V9.2.9 | [FW_MotorController_Release_SecureOTA_485_9.2.9.ota](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo1/firmware/basic/protobuf/v9.2.9/FW_MotorController_Release_SecureOTA_485_9.2.9.ota) |
 
 #### 触觉版
 
@@ -71,7 +70,19 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 
 ### Revo 2（二代）
 
-#### 基础版 (Basic)
+#### 官网下载版本
+
+升级前请核对设备型号、板卡和当前固件版本。V0.0.14 及更早版本的基础版设备升级至 V1.0.22U 前，请联系技术支持。
+
+| 适用范围 | 通信协议 | 版本 | 下载 | SHA-256 |
+| --- | --- | --- | --- | --- |
+| 基础版 / 进阶版 / 触觉版 | RS-485 / CAN FD | V1.0.22U | [Revo2_V1.0.22.U_2604021026.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.22.U/Revo2_V1.0.22.U_2604021026.bin) | `2be1c08679b1201deec702eecba8d7233d55ce85addbd837cbab0fb11127d60f` |
+| 进阶版手腕板 | EtherCAT / CAN FD | V1.0.0.P | [Revo2EC_1.0.0.P_2511101543.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.0.P/Revo2EC_1.0.0.P_2511101543.bin) | `15439cce5d844f78da1de942845986bf272153c00c453cb87991702f87c48fde` |
+| 触觉版手腕板 | EtherCAT / CAN FD | V1.0.0.F.1 | [Revo2EC_1.0.0.F.1_2511081425.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.0.F.1/Revo2EC_1.0.0.F.1_2511081425.bin) | `39e93003405ec1972decbe19d446923c5d14e8151d50ab13d43e09303a008db9` |
+| 进阶版 / 触觉版控制板 | EtherCAT / CAN FD | V1.0.22F | [Revo2_V1.0.22.F_2604021028.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.22.F/Revo2_V1.0.22.F_2604021028.bin) | `579c209df04ab3e16493d9e996fc8095bec27e894b2b4f70865311fd72303d53` |
+| 经典 CAN 2.0 兼容固件，适用型号请向技术支持确认 | CAN 2.0 | V1.0.6.C | [Revo2_V1.0.6.C_2512292019_can.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.6.C/Revo2_V1.0.6.C_2512292019_can.bin) | `701e5a52b4fe640b13792f16b0e29a62edf519a9f819dc74c5401298e3120146` |
+
+#### 基础版历史版本
 
 | 通信协议 | 固件版本 | 下载链接 |
 |---------|---------|---------|
@@ -82,7 +93,7 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 >
 > **注意事项二**：V0.0.14 及之前版本固件不能直接升级到此版本，升级方式请务必联系 BrainCo 技术人员或者通过网页右上角"帮助"入口提交工单。
 
-#### 进阶版 (Advanced)
+#### 进阶版历史版本
 
 | 通信协议 | 板卡类型 | 固件版本 | 下载链接 |
 |---------|---------|---------|---------|
@@ -90,7 +101,7 @@ Revo 系列灵巧手固件及上位机工具下载汇总。
 | EtherCAT / CAN FD | 手腕板 | V0.0.6 | [Revo2Pro_V0.0.6_2508301541_ec.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v0.0.6/Revo2Pro_V0.0.6_2508301541_ec.bin) |
 | EtherCAT / CAN FD | 控制板 | V1.0.10.F.1 | [Revo2_V1.0.10.F.1_2510091755.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.10.F.1/Revo2_V1.0.10.F.1_2510091755.bin) |
 
-#### 触觉版 (Tactile)
+#### 触觉版历史版本
 
 | 通信协议 | 板卡类型 | 固件版本 | 下载链接 |
 |---------|---------|---------|---------|
@@ -121,11 +132,15 @@ Revo3 主控固件通过 SDK 的 OTA/DFU 接口升级，支持 Modbus RTU 和 CA
 |---------|---------|
 | `FW_..._modbus_0.1.7.ota` | Revo 1 基础版 |
 | `FW_..._V1.8.32.F.ota` | Revo 1 触觉版 |
-| `FW_..._485_9.2.9.ota` | Revo 1 基础版 |
 | `Revo2_V1.0.20.U_2601091030.bin` | Revo 2 Basic / Advanced / Tactile |
 | `Revo2Pro_V0.0.6_2508301541_ec.bin` | Revo 2 Advanced (手腕板) |
 | `Revo2EC_0.0.8_2510211419.bin` | Revo 2 Tactile (手腕板) |
 | `Revo2_V1.0.10.F.1_2510091755.bin` | Revo 2 Advanced / Tactile (控制板) |
+| `Revo2_V1.0.22.U_2604021026.bin` | Revo 2 基础版 / 进阶版 / 触觉版 |
+| `Revo2EC_1.0.0.P_2511101543.bin` | Revo 2 进阶版手腕板 |
+| `Revo2EC_1.0.0.F.1_2511081425.bin` | Revo 2 触觉版手腕板 |
+| `Revo2_V1.0.22.F_2604021028.bin` | Revo 2 进阶版 / 触觉版控制板 |
+| `Revo2_V1.0.6.C_2512292019_can.bin` | Revo 2 经典 CAN 2.0 兼容固件，适用型号请向技术支持确认 |
 | `revo23-fw-V0.1.2-2609282036.bin` | Revo 3 主控固件 |
 | `revo23-fw-V0.1.3-2610120934.bin` | Revo 3 主控固件 |
 | `BC_Revo3_fw_21_V0.2.1.bin` | Revo 3 主控固件 |

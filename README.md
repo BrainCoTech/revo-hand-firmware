@@ -55,7 +55,6 @@ Supported protocols: Modbus / Protobuf / RS-485 / CAN FD / EtherCAT
 | Protocol | Version | Download |
 |----------|---------|----------|
 | Modbus | V0.1.7 | [FW_MotorController_Release_SecureOTA_modbus_0.1.7.ota](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo1/firmware/basic/modbus/v0.1.7/FW_MotorController_Release_SecureOTA_modbus_0.1.7.ota) |
-| Protobuf | V9.2.9 | [FW_MotorController_Release_SecureOTA_485_9.2.9.ota](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo1/firmware/basic/protobuf/v9.2.9/FW_MotorController_Release_SecureOTA_485_9.2.9.ota) |
 
 #### Tactile Edition
 
@@ -71,7 +70,19 @@ Supported protocols: Modbus / Protobuf / RS-485 / CAN FD / EtherCAT
 
 ### Revo 2 (2nd Generation)
 
-#### Basic
+#### Versions on the Product Download Page
+
+Check your device model, board, and installed firmware before upgrading. For Basic units running V0.0.14 or earlier, contact technical support before upgrading to V1.0.22U.
+
+| Applies to | Protocol | Version | Download | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Basic / Advanced / Touch | RS-485 / CAN FD | V1.0.22U | [Revo2_V1.0.22.U_2604021026.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.22.U/Revo2_V1.0.22.U_2604021026.bin) | `2be1c08679b1201deec702eecba8d7233d55ce85addbd837cbab0fb11127d60f` |
+| Advanced wrist board | EtherCAT / CAN FD | V1.0.0.P | [Revo2EC_1.0.0.P_2511101543.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.0.P/Revo2EC_1.0.0.P_2511101543.bin) | `15439cce5d844f78da1de942845986bf272153c00c453cb87991702f87c48fde` |
+| Touch wrist board | EtherCAT / CAN FD | V1.0.0.F.1 | [Revo2EC_1.0.0.F.1_2511081425.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.0.F.1/Revo2EC_1.0.0.F.1_2511081425.bin) | `39e93003405ec1972decbe19d446923c5d14e8151d50ab13d43e09303a008db9` |
+| Advanced / Touch controller board | EtherCAT / CAN FD | V1.0.22F | [Revo2_V1.0.22.F_2604021028.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.22.F/Revo2_V1.0.22.F_2604021028.bin) | `579c209df04ab3e16493d9e996fc8095bec27e894b2b4f70865311fd72303d53` |
+| Classic CAN 2.0 compatibility firmware. Confirm the device model with support. | CAN 2.0 | V1.0.6.C | [Revo2_V1.0.6.C_2512292019_can.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.6.C/Revo2_V1.0.6.C_2512292019_can.bin) | `701e5a52b4fe640b13792f16b0e29a62edf519a9f819dc74c5401298e3120146` |
+
+#### Basic Historical Versions
 
 | Protocol | Version | Download |
 |----------|---------|----------|
@@ -82,7 +93,7 @@ Supported protocols: Modbus / Protobuf / RS-485 / CAN FD / EtherCAT
 >
 > **Note 2:** Firmware versions V0.0.14 and earlier cannot be upgraded directly to this version. Please contact BrainCo technical support or submit a ticket for assistance.
 
-#### Advanced
+#### Advanced Historical Versions
 
 | Protocol | Board | Version | Download |
 |----------|-------|---------|----------|
@@ -90,7 +101,7 @@ Supported protocols: Modbus / Protobuf / RS-485 / CAN FD / EtherCAT
 | EtherCAT / CAN FD | Wrist | V0.0.6 | [Revo2Pro_V0.0.6_2508301541_ec.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v0.0.6/Revo2Pro_V0.0.6_2508301541_ec.bin) |
 | EtherCAT / CAN FD | Controller | V1.0.10.F.1 | [Revo2_V1.0.10.F.1_2510091755.bin](https://focus-resource.oss-cn-beijing.aliyuncs.com/revo2/firmware/v1.0.10.F.1/Revo2_V1.0.10.F.1_2510091755.bin) |
 
-#### Tactile
+#### Touch Historical Versions
 
 | Protocol | Board | Version | Download |
 |----------|-------|---------|----------|
@@ -119,11 +130,15 @@ Revo3 main-controller firmware is updated through the SDK OTA/DFU interface over
 |----------|-------------------|
 | `FW_..._modbus_0.1.7.ota` | Revo 1 Standard |
 | `FW_..._V1.8.32.F.ota` | Revo 1 Tactile |
-| `FW_..._485_9.2.9.ota` | Revo 1 Standard |
 | `Revo2_V1.0.20.U_2601091030.bin` | Revo 2 Basic / Advanced / Tactile |
 | `Revo2Pro_V0.0.6_2508301541_ec.bin` | Revo 2 Advanced (Wrist) |
 | `Revo2EC_0.0.8_2510211419.bin` | Revo 2 Tactile (Wrist) |
 | `Revo2_V1.0.10.F.1_2510091755.bin` | Revo 2 Advanced / Tactile (Controller) |
+| `Revo2_V1.0.22.U_2604021026.bin` | Revo 2 Basic / Advanced / Touch |
+| `Revo2EC_1.0.0.P_2511101543.bin` | Revo 2 Advanced wrist board |
+| `Revo2EC_1.0.0.F.1_2511081425.bin` | Revo 2 Touch wrist board |
+| `Revo2_V1.0.22.F_2604021028.bin` | Revo 2 Advanced / Touch controller board |
+| `Revo2_V1.0.6.C_2512292019_can.bin` | Revo 2 Classic CAN 2.0 compatibility firmware. Confirm the device model with support. |
 | `revo23-fw-V0.1.2-2609282036.bin` | Revo 3 main-controller firmware |
 | `revo23-fw-V0.1.3-2610120934.bin` | Revo 3 main-controller firmware |
 | `BC_Revo3_fw_21_V0.2.1.bin` | Revo 3 main-controller firmware |
